@@ -1,3 +1,3 @@
 # The upstream versions this port matches; scripts/sync-upstream.sh updates it.
-microsoft/mcp d97c4ee2b74357c3e4353e30606656c3530fa0c9
+microsoft/mcp c98bf48001abd3fe4fa9ea60b151fdf6391e3fba
 Microsoft.DataFactory.MCP.Core 0.22.0-beta
